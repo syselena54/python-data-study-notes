@@ -51,6 +51,19 @@ CSV 읽기 → 데이터 확인(head/info/describe) → 정제(drop/dropna/filln
 | --- | --- | --- |
 | 01 | [AI와 빅데이터를 결합한 국내외 논문 정리](references/ai-bigdata-papers.md) | [원문](https://syoungstory.tistory.com/21) |
 
+### 📓 주피터 노트북
+
+수업 시간에 직접 돌려 본 실습 파일입니다. 노트북으로 열어 셀을 하나씩 실행해 보세요.
+
+| 파일 | 내용 | 규모 |
+| --- | --- | --- |
+| [numpy_ch01_02.ipynb](notebooks/numpy_ch01_02.ipynb) | **NumPy 1~2장** — 리스트 vs 넘파이, 배열 생성·속성·자료형·연산, 벡터화 연산과 ufunc | 43개 셀 (코드 41) |
+| [pandas_ch06_08.ipynb](notebooks/pandas_ch06_08.ipynb) | **Pandas 6~8장** — 데이터 값 변환(`map`·`replace`·`apply`·`applymap`), 정렬(`sort_values`·`sort_index`), 병합(`concat`·`merge`·`join`) | 49개 셀 (코드 44) |
+| [pandas_ch01_06_lecture_notes.md](notebooks/pandas_ch01_06_lecture_notes.md) | **판다스 강의노트 텍스트 정리본** — Series·DataFrame부터 결측치·값 변환·정렬·병합·그룹화·피벗 테이블까지 (1~11장) | 마크다운 1편 |
+
+- 병합(merge) 방식 그림: [notebooks/images/merge-img.png](notebooks/images/merge-img.png) — `pandas_ch06_08.ipynb`의 8.2절에서 상대경로로 불러옵니다.
+- 위 노트북은 `first-repository2` 저장소에 있던, 여러 파일이 한 덩어리로 붙어 열리지 않던 `cc` 파일에서 원래 내용 그대로 복구한 것입니다.
+
 ## 폴더 구조
 
 ```
@@ -73,8 +86,14 @@ python-data-study-notes/
 ├── tableau/
 │   ├── 01-tableau-basics.md
 │   └── 02-tableau-advanced.md
-└── references/
-    └── ai-bigdata-papers.md
+├── references/
+│   └── ai-bigdata-papers.md
+└── notebooks/
+    ├── numpy_ch01_02.ipynb
+    ├── pandas_ch06_08.ipynb
+    ├── pandas_ch01_06_lecture_notes.md
+    └── images/
+        └── merge-img.png
 ```
 
 ## 자주 쓰는 흐름 한눈에
