@@ -36,7 +36,7 @@ result = df.loc[df["점수"] >= 80]
 print(result)
 ```
 
-```
+```text
    이름  점수
 0 철수  80
 1 영희  90
@@ -93,7 +93,7 @@ for t in tags:
     print(t)
 ```
 
-```
+```text
 <p>1</p>
 <p>2</p>
 <p>3</p>
@@ -143,7 +143,7 @@ df["결과"] = df["숫자"].apply(lambda x: x * 2)
 print(df)
 ```
 
-```
+```text
    숫자  결과
 0   1    2
 1   2    4
@@ -175,7 +175,7 @@ result = pd.merge(df1, df2, on="이름", how="inner")
 print(result)
 ```
 
-```
+```text
    이름  나이  점수
 0 철수  20  90
 1 영희  22  95

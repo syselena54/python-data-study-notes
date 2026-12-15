@@ -1,0 +1,11 @@
+# practical-templates: 샘플 데이터·산출물은 make_sample_data.py 로 다시 만들 수 있어 저장소에 넣지 않습니다.
+practical-templates/data/*.csv
+practical-templates/data/*.db
+practical-templates/outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

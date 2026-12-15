@@ -36,7 +36,7 @@ df.info()
 df.info(memory_usage="deep", show_counts=False)
 ```
 
-```
+```text
 <class 'pandas.core.frame.DataFrame'>
 RangeIndex: 3 entries, 0 to 2
 Data columns (total 2 columns):
@@ -70,7 +70,7 @@ print(df.isna())
 print(df.isna().sum())     # 열별 결측 개수 - 실무 필수 확인
 ```
 
-```
+```text
    이름     점수
 0  False  False
 1   True   True

@@ -29,7 +29,7 @@ print(df)
 
 **data.csv**
 
-```
+```text
 이름,나이,전공
 민수,21,AI
 지은,22,경영
@@ -38,7 +38,7 @@ print(df)
 
 **출력**
 
-```
+```text
    이름  나이   전공
 0  민수  21    AI
 1  지은  22   경영
@@ -58,7 +58,7 @@ df = pd.read_csv("data.csv", header=None)       # 숫자 인덱스를 열 이름
 
 `header=None`일 때 출력:
 
-```
+```text
    0    1    2
 0 번호  이름  나이
 1  1   민수  21
@@ -82,7 +82,7 @@ df = pd.read_csv("data.csv", header=None, names=["번호", "이름", "나이"])
 df = pd.read_csv("data.csv", index_col="번호")
 ```
 
-```
+```text
      이름  나이
 번호
 1    민수  21
@@ -121,7 +121,7 @@ df = pd.read_csv("data.csv", dtype={"번호": str, "나이": int})
 
 CSV가 꼭 쉼표만 쓰는 것은 아니다.
 
-```
+```text
 이름|나이|전공
 민수|21|AI
 ```
@@ -202,7 +202,7 @@ print(df.head(3))    # 앞 3개 행
 print(df.tail())     # 마지막 5개 행
 ```
 
-```
+```text
    이름  나이   전공
 0 민수  21    AI
 1 지은  22   경영
@@ -223,7 +223,7 @@ df.to_csv("student.csv")
 
 기본적으로 인덱스도 함께 저장된다.
 
-```
+```text
 ,이름,나이,전공
 0,민수,21,AI
 1,지은,22,경영
@@ -236,7 +236,7 @@ df.to_csv("student.csv")
 df.to_csv("student.csv", index=False)
 ```
 
-```
+```text
 이름,나이,전공
 민수,21,AI
 지은,22,경영
@@ -266,7 +266,7 @@ df.to_csv("student.csv", columns=["이름", "나이"], index=False)
 df.to_csv("student.csv", sep="|", index=False)
 ```
 
-```
+```text
 이름|나이|전공
 민수|21|AI
 지은|22|경영
@@ -306,7 +306,7 @@ df["나이"] = df["나이"] + 1
 df.to_csv("result.csv", index=False, encoding="utf-8-sig")
 ```
 
-```
+```text
 CSV 읽기 → head → info → describe → groupby → to_csv
 ```
 

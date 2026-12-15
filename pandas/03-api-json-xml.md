@@ -116,7 +116,7 @@ for item in root.findall("item"):
     print(name, price)
 ```
 
-```
+```text
 사과 1000
 바나나 2500
 ```

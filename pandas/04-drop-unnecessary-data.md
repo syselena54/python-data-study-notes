@@ -102,7 +102,7 @@ df = pd.DataFrame({
 print(df.duplicated())
 ```
 
-```
+```text
 0    False
 1    False
 2     True
@@ -144,7 +144,7 @@ df = pd.DataFrame({
 print(df.groupby("반").mean())
 ```
 
-```
+```text
     점수
 반
 A   85.0
@@ -197,7 +197,7 @@ df = pd.DataFrame({"이름": ["철수", "영희"], "점수": [80, 90]})
 print(df.set_index("이름"))
 ```
 
-```
+```text
      점수
 이름
 철수   80
@@ -246,7 +246,7 @@ df1.update(df2)
 print(df1)
 ```
 
-```
+```text
     점수
 0  100
 1   90

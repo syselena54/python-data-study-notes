@@ -211,7 +211,7 @@ plt.show()
 
 출력 예시
 
-```
+```text
    class gender  math
 0      A      M    85
 1      A      M    95

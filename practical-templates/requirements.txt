@@ -1,0 +1,11 @@
+# 실무 템플릿(practical-templates) 실행 환경
+# 사용: pip install -r requirements.txt
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.11
+
+# 노트북(02~04)을 직접 실행할 때만 필요합니다.
+jupyter>=1.0
+
+# 05_sql_analytics_patterns.sql 검증 도구(data/build_sqlite.py)는 표준 라이브러리 sqlite3 만 씁니다.
