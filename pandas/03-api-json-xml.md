@@ -64,7 +64,7 @@ df = pd.read_json(text)
 > 중첩이 깊은 JSON은 `pd.json_normalize(data)`로 펼치는 편이 편하다.
 > `read_json`은 최상위가 리스트/딕셔너리로 깔끔할 때 잘 동작한다.
 
-### 정리
+### JSON 정리
 
 | 함수 | 방향 | 결과 |
 | --- | --- | --- |
@@ -165,7 +165,7 @@ items = data["response"]["body"]["items"]["item"]
 print(len(items), "건")
 ```
 
-### 정리
+### HTTP 요청 정리
 
 | 함수 | 기능 |
 | --- | --- |
