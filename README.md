@@ -43,6 +43,8 @@ CSV 읽기 → 데이터 확인(head/info/describe) → 정제(drop/dropna/filln
 | 05 | [Matplotlib 실전 정리](matplotlib/05-matplotlib-cookbook.md) | `plot`/`bar`/`barh`/`subplot`/`scatter`/`hist`/`boxplot`/`pie` 실습 코드 | [원문](https://syoungstory.tistory.com/17) |
 | 06 | [판다스 내장 그래프 도구 활용](matplotlib/06-pandas-builtin-plot.md) | `df.plot`, `groupby().plot()`, `pivot_table().plot()` | [원문](https://syoungstory.tistory.com/18) |
 
+> 01·05·06 노트의 실행 결과 그래프 **28장**은 `matplotlib/images/` 에 정리해 두었고, 각 코드 아래에 바로 넣어 두었습니다.
+
 ### 📈 Tableau
 
 | # | 노트 | 다루는 차트 | 원문 |
@@ -113,10 +115,12 @@ python-data-study-notes/
 │   ├── 03-figure-elements.md
 │   ├── 04-line-and-bar-charts.md
 │   ├── 05-matplotlib-cookbook.md
-│   └── 06-pandas-builtin-plot.md
+│   ├── 06-pandas-builtin-plot.md
+│   └── images/                     # 노트 01·05·06 실행 결과 그래프 28장
 ├── tableau/
 │   ├── 01-tableau-basics.md
-│   └── 02-tableau-advanced.md
+│   ├── 02-tableau-advanced.md
+│   └── images/                     # 태블로 차트 스크린샷 32장
 ├── references/
 │   └── ai-bigdata-papers.md
 ├── notebooks/

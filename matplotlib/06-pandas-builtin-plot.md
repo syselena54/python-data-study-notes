@@ -72,6 +72,14 @@ plt.grid(True, linestyle=":", alpha=0.6)
 plt.show()
 ```
 
+![df.plot(kind="line")으로 그린 과일 판매 추이](images/06-01-df-plot-line.png)
+
+**실행 결과**: `Fruit Sales Trend` — `Year`가 x축, `Apple`·`Banana` 두 열이 범례와 색으로 자동 매칭된 선 그래프. Apple은 2025년 890에서 정점을 찍고, Banana는 2025년 600이 가장 높다.
+
+![df.plot(kind="bar")로 그린 과일 판매 비교](images/06-02-df-plot-bar.png)
+
+**실행 결과**: `Fruit Sales Comparison` — 연도별로 Apple(하늘색)과 Banana(연두색) 막대가 나란히 놓인 다중 막대 그래프. `plt.xticks(rotation=0)`으로 x축 연도가 반듯하게 서 있다.
+
 **포인트**
 - `kind="line"`이 기본값. `"bar"`, `"barh"`, `"hist"`, `"box"`, `"pie"`, `"scatter"`, `"area"` 등이 있다.
 - `color`에 리스트를 주면 열 순서대로 색이 배정된다.
@@ -125,6 +133,18 @@ plt.legend(loc="upper left")
 plt.show()
 ```
 
+![groupby().mean().plot(kind="bar") — 학급별 수학 평균](images/06-03-groupby-bar-math.png)
+
+**실행 결과**: `Average Math Score by Class` — A 약 88, B 72.5, C 약 91. `groupby("class")["math"].mean()`의 결과가 바로 세로 막대가 됐다.
+
+![groupby().mean().plot(kind="line") — 학급별 과학 평균](images/06-04-groupby-line-sci.png)
+
+**실행 결과**: `Average Science Score by Class` — A 약 88, B 71, C 약 91을 꾀은선으로 이은 그래프. B에서 아래로 꺾였다가 C에서 가장 높아진다.
+
+![groupby().mean().plot(kind="bar") — 세 과목 비교](images/06-05-groupby-bar-multi.png)
+
+**실행 결과**: `Average Scores Comparison by Class` — math(파랑)·eng(주황)·sci(초록) 세 과목 평균을 학급별로 나란히 그린 다중 막대 그래프. 범례가 왼쪽 위에 붙는다.
+
 ### 두 개 이상 열로 묶기 + `unstack()`
 
 ```python
@@ -160,6 +180,14 @@ plt.xticks(rotation=0)
 plt.ylim(0, 100), plt.grid(True, linestyle=":", alpha=0.6)
 plt.show()
 ```
+
+![Class별 평균 점수 막대그래프](images/06-06-groupby-bar-score.png)
+
+**실행 결과**: `Average Score by Class` — 하늘색 막대 두 개로 학급별 전체 평균 점수를 비교했다. A가 약 88, B가 약 78로 A가 더 높다.
+
+![Class·Gender별 평균 점수 다중 막대그래프](images/06-07-groupby-unstack-bar.png)
+
+**실행 결과**: `Score Comparison by Class & Gender` — `groupby(["Class", "Gender"])["Score"].mean().unstack().plot(kind="bar")`. A는 M(하늘색) 90이 F(분홍색) 85보다 높고, B는 F 90이 M 65보다 높다. 범례 제목은 `Gender`다.
 
 > `unstack()`을 하지 않으면 인덱스가 `(Class, Gender)` 멀티인덱스로 남아 그래프가 엉킨다.
 > **두 범주를 나란히 비교하고 싶으면 `.unstack()`** 이라고 기억해 두면 된다.
@@ -208,6 +236,14 @@ plt.xlabel("Class"), plt.ylabel("Score")
 plt.grid(True, linestyle=":", alpha=0.6)
 plt.show()
 ```
+
+![pivot_table 결과의 다중 막대그래프](images/06-08-pivot-bar.png)
+
+**실행 결과**: `Average Math Score by Class & Gender` — pivot table의 index(class A·B·C)가 x축, columns(gender F·M)가 분홍·하늘색 막대와 범례로 자동 대응된다. A: F 85·M 90, B: F 약 83·M 60, C: F·M 모두 90이다.
+
+![pivot_table 결과의 선 그래프](images/06-09-pivot-line.png)
+
+**실행 결과**: `Score Trend by Class & Gender` — 같은 pivot table을 `kind="line", marker="o"`로 그린 그래프. F(파랑)는 85 → 약 83 → 90으로 완만하고, M(주황)은 A 90에서 B 60까지 떨어졌다가 C 90으로 다시 올라간다.
 
 출력 예시
 

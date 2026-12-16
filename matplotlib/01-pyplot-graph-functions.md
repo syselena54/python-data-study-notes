@@ -37,6 +37,10 @@ plt.title("Line Graph")
 plt.show()
 ```
 
+![plt.plot()으로 그린 기본 선 그래프](images/01-01-line-graph.png)
+
+**실행 결과**: `Line Graph` — (1, 10)에서 출발해 (4, 30)까지 오른쪽 위로 올라가는 선 그래프. 시간에 따른 변화나 추세를 볼 때 쓰는 가장 기본 형태다.
+
 > `plt.plot([10, 20, 30, 40])`처럼 리스트 하나만 주면 y 값으로 쓰이고, x 축은 0부터 1씩 자동으로 채워진다.
 
 ---
@@ -57,6 +61,10 @@ plt.scatter(x, y)
 plt.title("Scatter Plot")
 plt.show()
 ```
+
+![plt.scatter()로 그린 산점도](images/01-02-scatter-plot.png)
+
+**실행 결과**: `Scatter Plot` — (1, 2), (2, 4), (3, 1), (4, 8), (5, 7) 다섯 점이 찍힌 산점도. 점 사이를 선으로 잇지 않아 두 변수의 관계만 드러난다.
 
 ---
 
@@ -80,6 +88,14 @@ plt.barh(subjects, scores)
 plt.show()
 ```
 
+![plt.bar()로 그린 세로 막대그래프](images/01-03-bar-chart.png)
+
+**실행 결과**: `Bar Chart` — Math 90, English 85, Science 95 세 과목을 세로 막대로 비교했다. 가장 낮은 English가 가운데에 서 있다.
+
+![plt.barh()로 그린 가로 막대그래프](images/01-04-barh-chart.png)
+
+**실행 결과**: 같은 점수를 `plt.barh()`로 그리면 항목 이름(Math·English·Science)이 세로축에 놓이고 막대가 오른쪽으로 뻗는다.
+
 > 두 번째 값(높이)의 개수는 첫 번째 값(위치)의 개수와 같아야 한다.
 
 ---
@@ -101,6 +117,10 @@ plt.title("Histogram")
 plt.show()
 ```
 
+![plt.hist()로 그린 히스토그램](images/01-05-histogram.png)
+
+**실행 결과**: `Histogram` — `np.random.randn(100)` 난수 100개를 10개 구간으로 나눈 히스토그램. 0 근처(–0.5~0) 막대가 30으로 가장 높고 좌우로 갈수록 낮아진다.
+
 ---
 
 ## 파이 차트
@@ -119,6 +139,10 @@ plt.pie(sizes, labels=labels)
 plt.title("Pie Chart")
 plt.show()
 ```
+
+![plt.pie()로 그린 파이 차트](images/01-06-pie-chart.png)
+
+**실행 결과**: `Pie Chart` — A 40, B 35, C 25의 비율이 파랑(A)·주황(B)·초록(C) 세 조각으로 나뉜 파이 차트.
 
 ```python
 # 원이 찌그러질 때
@@ -144,6 +168,10 @@ plt.boxplot(data)
 plt.title("Box Plot")
 plt.show()
 ```
+
+![plt.boxplot()로 그린 상자그림](images/01-07-boxplot.png)
+
+**실행 결과**: `Box Plot` — 표준정규분포 난수 100개의 상자그림. 가운데 주황색 선이 중앙값이고, 아래쪽에 찍힌 동그라미 두 개는 이상치다.
 
 ```python
 # 두 그룹을 나란히 비교
@@ -171,6 +199,10 @@ plt.fill_between(x, y)
 plt.show()
 ```
 
+![plt.fill_between()으로 그린 영역 그래프](images/01-08-fill-between.png)
+
+**실행 결과**: `plt.fill_between(x, y)` — (1, 3) → (2, 5) → (3, 2) → (4, 6)의 선 아래를 0 기준선까지 채운 영역 그래프. 제목과 축 이름은 따로 붙이지 않았다.
+
 ```python
 # 두 선 사이 채우기
 plt.fill_between(x, low, high, alpha=0.3)
@@ -193,6 +225,10 @@ plt.bar(["A", "B", "C"], [3, 7, 5])
 
 plt.show()
 ```
+
+![plt.subplot()으로 나란히 그린 두 그래프](images/01-09-subplot.png)
+
+**실행 결과**: 왼쪽(`subplot(1, 2, 1)`)은 `[1, 2, 3] → [1, 4, 9]` 선 그래프, 오른쪽(`subplot(1, 2, 2)`)은 A·B·C 막대그래프(3, 7, 5)다. 한 화면에 두 그래프가 나란히 배치된다.
 
 > `subplot`은 순서대로 칸을 채우는 방식이고, `plt.subplots()`는 `fig, axes = ...`로 한 번에 받아
 > `axes[0].plot(...)`처럼 쓰는 방식이다. 칸이 많으면 `subplots()`가 편하다.
